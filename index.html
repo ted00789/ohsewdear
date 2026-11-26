@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OhSEWDear | Handmade creations for those dearest to you</title>
+  <meta name="description" content="Custom handmade kids' clothes, hair accessories, home decorations, quilts and more by Sarah Manas. Soft pastels, playful designs, made with love.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <!-- Replace with your logo image later -->
+        <img src="images/logo.png" alt="OhSEWDear logo">
+        <div class="logo-text">Oh<span>SEW</span>Dear</div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact / Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <img src="images/logo.png" alt="OhSEWDear – Handmade creations for those dearest to you" class="hero-logo">
+        <p class="slogan">Handmade creations for those dearest to you</p>
+        <div class="hero-buttons">
+          <a href="gallery.html" class="btn btn-primary">See the Gallery</a>
+          <a href="contact.html" class="btn btn-secondary">Request a Custom Piece</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Made with love, just for you</h2>
+        <p class="section-subtitle">
+          Custom kids’ clothes, adorable hair bows & headbands, birthday accessories, 
+          home decorations, quilts, embroidery and more. Browse for inspiration, then tell me what you’d love to have made!
+        </p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-img">
+              <span class="placeholder-emoji">👗</span>
+            </div>
+            <div class="card-body">
+              <h3>Kids’ Clothing</h3>
+              <p>Soft, playful outfits made especially for little ones.</p>
+              <a href="gallery.html?filter=kids-clothing" class="btn btn-pink">View pieces</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">
+              <span class="placeholder-emoji">🎀</span>
+            </div>
+            <div class="card-body">
+              <h3>Hair Accessories</h3>
+              <p>Bows, headbands, ties and more in the sweetest colors.</p>
+              <a href="gallery.html?filter=hair-accessories" class="btn btn-pink">View pieces</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">
+              <span class="placeholder-emoji">🏠</span>
+            </div>
+            <div class="card-body">
+              <h3>Home & Celebrations</h3>
+              <p>Decorations, birthday accessories, quilts and keepsakes.</p>
+              <a href="gallery.html?filter=home-decor" class="btn btn-pink">View pieces</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS TEASER -->
+    <section class="section" style="background: linear-gradient(180deg, #FFF8F0 0%, #F8E8F0 100%);">
+      <div class="container">
+        <h2 class="section-title">How it works</h2>
+        <p class="section-subtitle">Simple, friendly, and made just for you</p>
+
+        <div class="steps">
+          <div class="step">
+            <h3>You reach out</h3>
+            <p>Share an idea or point to something you love in the gallery.</p>
+          </div>
+          <div class="step">
+            <h3>We create together</h3>
+            <p>We chat about colors, details and size so it’s exactly how you imagined.</p>
+          </div>
+          <div class="step">
+            <h3>I make it for you</h3>
+            <p>Handmade with care and sent your way.</p>
+          </div>
+        </div>
+
+        <div class="text-center mt-2">
+          <a href="how-it-works.html" class="btn btn-mint">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container text-center">
+        <h2 class="section-title">Ready to create something special?</h2>
+        <p class="section-subtitle">I’d love to hear your ideas!</p>
+        <a href="contact.html" class="btn btn-primary" style="background: var(--soft-pink);">Contact Sarah</a>
+        <p style="margin-top: 1.5rem; font-size: 1.15rem;">
+          Or call / text: <a href="tel:2054278923" style="font-weight: 700; color: #E8A0BF;">(205) 427-8923</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo-text">OhSEWDear</div>
+    <p>Handmade creations for those dearest to you</p>
+    <div class="footer-links">
+      <a href="gallery.html">Gallery</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p style="font-size: 0.9rem; opacity: 0.7;">
+      © <span id="year"></span> Sarah Manas · OhSEWDear
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

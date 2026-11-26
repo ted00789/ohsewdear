@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing | OhSEWDear</title>
+  <meta name="description" content="Starting prices for custom handmade kids' clothes, accessories, home decor and more by OhSEWDear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="OhSEWDear logo">
+        <div class="logo-text">Oh<span>SEW</span>Dear</div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="pricing.html" class="active">Pricing</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact / Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Pricing</h1>
+        <p class="section-subtitle">
+          These are starting points. Every piece is custom, so the final price depends on size, 
+          materials, and details. Reach out and we’ll figure out the perfect price for your project!
+        </p>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>Kids’ Clothing</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Dresses, rompers, outfits and more — sized just right.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Hair Accessories</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Bows, headbands, ties and matching sets.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Home Decorations</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Pillows, wall pieces, and sweet home accents.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Birthday Accessories</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Banners, party pieces and celebration details.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Quilts & Larger Pieces</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Baby quilts, throws and special larger projects.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Embroidery, Appliqué & Small Items</h3>
+            <div class="starting">Starting at $X</div>
+            <p>Bookmarks, custom embroidery and little keepsakes.</p>
+            <a href="contact.html" class="btn btn-pink">Ask about yours</a>
+          </div>
+        </div>
+
+        <div class="text-center mt-2" style="max-width: 600px; margin-left: auto; margin-right: auto;">
+          <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+            Not sure which category fits? Just send a description or photo of your idea 
+            and I’ll give you a clear quote.
+          </p>
+          <a href="contact.html" class="btn btn-mint">Get a custom quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo-text">OhSEWDear</div>
+    <p>Handmade creations for those dearest to you</p>
+    <div class="footer-links">
+      <a href="gallery.html">Gallery</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p style="font-size: 0.9rem; opacity: 0.7;">
+      © <span id="year"></span> Sarah Manas · OhSEWDear
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

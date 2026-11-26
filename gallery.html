@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | OhSEWDear</title>
+  <meta name="description" content="Browse handmade kids' clothes, hair accessories, home decorations, quilts and more for inspiration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="OhSEWDear logo">
+        <div class="logo-text">Oh<span>SEW</span>Dear</div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact / Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Inspiration Gallery</h1>
+        <p class="section-subtitle">
+          Browse pieces I’ve made. If you see something you love, click “Request Similar” 
+          and tell me what you’d like — same design, different colors, or a new idea inspired by it!
+        </p>
+
+        <!-- Filters -->
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="kids-clothing">Kids’ Clothing</button>
+          <button class="filter-btn" data-filter="hair-accessories">Hair Accessories</button>
+          <button class="filter-btn" data-filter="home-decor">Home Decor</button>
+          <button class="filter-btn" data-filter="birthday">Birthday</button>
+          <button class="filter-btn" data-filter="quilts">Quilts & Larger</button>
+          <button class="filter-btn" data-filter="embroidery">Embroidery & Appliqué</button>
+          <button class="filter-btn" data-filter="small-items">Bookmarks & Small</button>
+        </div>
+
+        <!-- Gallery Grid - PLACEHOLDERS. Replace with real photos later -->
+        <div class="gallery-grid">
+
+          <!-- Example item 1 -->
+          <div class="gallery-item" data-category="kids-clothing">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">👗</span>
+              <!-- <img src="images/kids-dress-1.jpg" alt="Custom kids dress"> -->
+            </div>
+            <div class="info">
+              <h3>Soft Pastel Dress</h3>
+              <p class="category">Kids’ Clothing</p>
+              <a href="contact.html?item=Soft%20Pastel%20Dress" class="btn btn-pink" data-request-item="Soft Pastel Dress">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 2 -->
+          <div class="gallery-item" data-category="hair-accessories">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">🎀</span>
+            </div>
+            <div class="info">
+              <h3>Classic Hair Bow Set</h3>
+              <p class="category">Hair Accessories</p>
+              <a href="contact.html?item=Classic%20Hair%20Bow%20Set" class="btn btn-pink" data-request-item="Classic Hair Bow Set">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 3 -->
+          <div class="gallery-item" data-category="hair-accessories">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">👑</span>
+            </div>
+            <div class="info">
+              <h3>Floral Headband</h3>
+              <p class="category">Hair Accessories</p>
+              <a href="contact.html?item=Floral%20Headband" class="btn btn-pink" data-request-item="Floral Headband">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 4 -->
+          <div class="gallery-item" data-category="home-decor">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">🏡</span>
+            </div>
+            <div class="info">
+              <h3>Embroidered Pillow</h3>
+              <p class="category">Home Decor</p>
+              <a href="contact.html?item=Embroidered%20Pillow" class="btn btn-pink" data-request-item="Embroidered Pillow">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 5 -->
+          <div class="gallery-item" data-category="birthday">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">🎂</span>
+            </div>
+            <div class="info">
+              <h3>Birthday Banner & Accessories</h3>
+              <p class="category">Birthday</p>
+              <a href="contact.html?item=Birthday%20Banner%20%26%20Accessories" class="btn btn-pink" data-request-item="Birthday Banner & Accessories">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 6 -->
+          <div class="gallery-item" data-category="quilts">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">🛏️</span>
+            </div>
+            <div class="info">
+              <h3>Baby Quilt</h3>
+              <p class="category">Quilts & Larger Pieces</p>
+              <a href="contact.html?item=Baby%20Quilt" class="btn btn-pink" data-request-item="Baby Quilt">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 7 -->
+          <div class="gallery-item" data-category="embroidery">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">✨</span>
+            </div>
+            <div class="info">
+              <h3>Custom Appliqué Design</h3>
+              <p class="category">Embroidery & Appliqué</p>
+              <a href="contact.html?item=Custom%20Appliqué%20Design" class="btn btn-pink" data-request-item="Custom Appliqué Design">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 8 -->
+          <div class="gallery-item" data-category="small-items">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">📖</span>
+            </div>
+            <div class="info">
+              <h3>Fabric Bookmark</h3>
+              <p class="category">Bookmarks & Small Items</p>
+              <a href="contact.html?item=Fabric%20Bookmark" class="btn btn-pink" data-request-item="Fabric Bookmark">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 9 -->
+          <div class="gallery-item" data-category="kids-clothing">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">👕</span>
+            </div>
+            <div class="info">
+              <h3>Playful Romper</h3>
+              <p class="category">Kids’ Clothing</p>
+              <a href="contact.html?item=Playful%20Romper" class="btn btn-pink" data-request-item="Playful Romper">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Example item 10 -->
+          <div class="gallery-item" data-category="hair-accessories">
+            <div class="img-wrap">
+              <span class="placeholder-emoji">🎀</span>
+            </div>
+            <div class="info">
+              <h3>Matching Sister Bows</h3>
+              <p class="category">Hair Accessories</p>
+              <a href="contact.html?item=Matching%20Sister%20Bows" class="btn btn-pink" data-request-item="Matching Sister Bows">Request Similar</a>
+            </div>
+          </div>
+
+          <!-- Add more items the same way when you have photos -->
+          <!-- 
+          <div class="gallery-item" data-category="CATEGORY-HERE">
+            <div class="img-wrap">
+              <img src="images/YOUR-PHOTO.jpg" alt="Description">
+            </div>
+            <div class="info">
+              <h3>Item Name</h3>
+              <p class="category">Category Name</p>
+              <a href="contact.html?item=Item%20Name" class="btn btn-pink" data-request-item="Item Name">Request Similar</a>
+            </div>
+          </div>
+          -->
+
+        </div>
+
+        <p class="text-center mt-2" style="color: var(--text-light);">
+          More pieces coming soon! These are placeholders — real photos will be added next.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo-text">OhSEWDear</div>
+    <p>Handmade creations for those dearest to you</p>
+    <div class="footer-links">
+      <a href="gallery.html">Gallery</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p style="font-size: 0.9rem; opacity: 0.7;">
+      © <span id="year"></span> Sarah Manas · OhSEWDear
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
